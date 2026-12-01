@@ -1,6 +1,6 @@
-📊 *Briefing Pré-Mercado EUA* (30/11/2026)
+📊 *Briefing Pré-Mercado EUA* (01/12/2026)
 
-📈 *VIX Atual:* 23.61 — 🟡 Alerta Moderado (Cautela nos Breakouts)
+📈 *VIX Atual:* 20.65 — 🟡 Alerta Moderado (Cautela nos Breakouts)
 
 📋 *Watchlist Ativa:* 22 ativos monitorizados
 
