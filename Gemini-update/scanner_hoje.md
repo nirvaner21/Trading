@@ -1,10 +1,9 @@
 🎯 *Scanner Técnico Swing Trade (14h00)*
 
 🟢 *Em Tendência de Alta (Preço > 50 > 200 | RSI 45-65):*
-• *AAPL*: $345.98 | RSI: 47.0 | Vol: 0.39x
-• *TSLA*: $412.20 | RSI: 57.2 | Vol: 0.60x
-• *LMT*: $623.07 | RSI: 61.7 | Vol: 0.29x
-• *COST*: $1104.53 | RSI: 64.2 | Vol: 0.46x
+• *AAPL*: $347.66 | RSI: 48.9 | Vol: 0.38x
+• *LMT*: $616.86 | RSI: 58.2 | Vol: 0.34x
+• *COST*: $1100.94 | RSI: 62.3 | Vol: 0.27x
 
 🟣 *Possível Reversão / Sobrevenda (RSI < 35):*
-• *MSFT*: $447.92 | RSI: 26.6 | Vol: 0.57x
+• *MSFT*: $452.01 | RSI: 28.4 | Vol: 0.40x
