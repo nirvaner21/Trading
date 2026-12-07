@@ -1,5 +1,5 @@
 ⚡ *RADAR DE CATALISADORES E CONTRATOS* ⚡
 
-📌 *AMAT* (13:45 - Yahoo)
-📰 *What Moved Lam Research Stock On Thursday?*
-🔗 [Ver Notícia](https://finnhub.io/api/news?id=b712549314566e059723f07afef08ff36fa4ae607fe14ad35e56b7e2c49a5a8e)
+📌 *BAC* (13:47 - Yahoo)
+📰 *BofA’s Top U.S. REIT Picks for 2027: Growth and Value*
+🔗 [Ver Notícia](https://finnhub.io/api/news?id=83638eac73f1eee019ad1d4013ce653a28a4867264c5e21ceaa085c1d574cfe6)
