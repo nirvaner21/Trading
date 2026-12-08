@@ -1,5 +1,5 @@
 ⚡ *RADAR DE CATALISADORES E CONTRATOS* ⚡
 
-📌 *BAC* (13:47 - Yahoo)
-📰 *BofA’s Top U.S. REIT Picks for 2027: Growth and Value*
-🔗 [Ver Notícia](https://finnhub.io/api/news?id=83638eac73f1eee019ad1d4013ce653a28a4867264c5e21ceaa085c1d574cfe6)
+📌 *BA* (19:47 - Yahoo)
+📰 *Why Archer Aviation (ACHR) Stock Fell Nearly 6% Despite an $80 Million Defense Deal*
+🔗 [Ver Notícia](https://finnhub.io/api/news?id=69ecff2732aae2bc776b50ea8b8c9025cc86fd515704b7854928c00e6ad0869b)
