@@ -1,5 +1,5 @@
 ⚡ *RADAR DE CATALISADORES E CONTRATOS* ⚡
 
-📌 *BA* (19:47 - Yahoo)
-📰 *Why Archer Aviation (ACHR) Stock Fell Nearly 6% Despite an $80 Million Defense Deal*
-🔗 [Ver Notícia](https://finnhub.io/api/news?id=69ecff2732aae2bc776b50ea8b8c9025cc86fd515704b7854928c00e6ad0869b)
+📌 *AMAT* (13:45 - Yahoo)
+📰 *ASML Is Down Nearly 20% Over 6 Months: This Massive Bank Says It Will Double in 12 Months*
+🔗 [Ver Notícia](https://finnhub.io/api/news?id=e1c4c2f6dd2180c555a2ea4df3e6fe1a2a5d97973bd148a3656bfe681382948d)
