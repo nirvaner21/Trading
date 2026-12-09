@@ -1,5 +1,5 @@
 ⚡ *RADAR DE CATALISADORES E CONTRATOS* ⚡
 
-📌 *AMAT* (13:45 - Yahoo)
-📰 *ASML Is Down Nearly 20% Over 6 Months: This Massive Bank Says It Will Double in 12 Months*
-🔗 [Ver Notícia](https://finnhub.io/api/news?id=e1c4c2f6dd2180c555a2ea4df3e6fe1a2a5d97973bd148a3656bfe681382948d)
+📌 *AMAT* (19:48 - Yahoo)
+📰 *Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?*
+🔗 [Ver Notícia](https://finnhub.io/api/news?id=406cbd8c0a69094d5f51e2c2a8f70a43da43cd1e964070c11833ff222af7263d)
