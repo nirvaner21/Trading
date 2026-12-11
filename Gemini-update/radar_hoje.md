@@ -1,9 +1,8 @@
-📊 *Briefing Pré-Mercado EUA* (10/12/2026)
+📊 *Briefing Pré-Mercado EUA* (11/12/2026)
 
-📈 *VIX Atual:* 21.27 — 🟡 Alerta Moderado (Cautela nos Breakouts)
+📈 *VIX Atual:* 25.78 — 🔴 Alta Volatilidade (Foco em Reversão / Reduzir Lote)
 
 📋 *Watchlist Ativa:* 22 ativos monitorizados
 
 ⚠️ *ATENÇÃO — Earnings nos próximos 10 dias:*
-• *AVGO*: 2026-12-09 (Após o Fecho (AMC)) | EPS Est: $3.8908
 • *COST*: 2026-12-10 (Após o Fecho (AMC)) | EPS Est: $5.0201
