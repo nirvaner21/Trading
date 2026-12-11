@@ -1,5 +1,5 @@
 ⚡ *RADAR DE CATALISADORES E CONTRATOS* ⚡
 
-📌 *AMAT* (19:48 - Yahoo)
-📰 *Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?*
-🔗 [Ver Notícia](https://finnhub.io/api/news?id=406cbd8c0a69094d5f51e2c2a8f70a43da43cd1e964070c11833ff222af7263d)
+📌 *BAC* (13:47 - Yahoo)
+📰 *Private credit beats public comps; redemption pressure set to ease – BofA*
+🔗 [Ver Notícia](https://finnhub.io/api/news?id=13f50e2910322db791a9558ef827201d2b97dfa1daf699aa697d36e94ac48427)
