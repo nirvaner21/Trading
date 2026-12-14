@@ -1,8 +1,7 @@
-📊 *Briefing Pré-Mercado EUA* (11/12/2026)
+📊 *Briefing Pré-Mercado EUA* (14/12/2026)
 
-📈 *VIX Atual:* 25.78 — 🔴 Alta Volatilidade (Foco em Reversão / Reduzir Lote)
+📈 *VIX Atual:* 23.65 — 🟡 Alerta Moderado (Cautela nos Breakouts)
 
 📋 *Watchlist Ativa:* 22 ativos monitorizados
 
-⚠️ *ATENÇÃO — Earnings nos próximos 10 dias:*
-• *COST*: 2026-12-10 (Após o Fecho (AMC)) | EPS Est: $5.0201
+✅ *Caminho livre:* Nenhuma ação da Watchlist apresenta resultados nos próximos 10 dias.
