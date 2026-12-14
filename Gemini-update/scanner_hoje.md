@@ -1,12 +1,11 @@
 🎯 *Scanner Técnico Swing Trade (14h00)*
 
 🟢 *Em Tendência de Alta (Preço > 50 > 200 | RSI 45-65):*
-• *META*: $683.58 | RSI: 61.8 | Vol: 0.85x
-• *RTX*: $207.84 | RSI: 63.5 | Vol: 0.40x
-• *LMT*: $615.15 | RSI: 56.3 | Vol: 0.26x
-• *COST*: $1061.33 | RSI: 45.9 | Vol: 0.43x
-• *HD*: $348.98 | RSI: 53.2 | Vol: 0.26x
-• *PG*: $174.35 | RSI: 60.3 | Vol: 0.34x
+• *META*: $663.11 | RSI: 55.5 | Vol: 0.72x
+• *RTX*: $205.78 | RSI: 60.6 | Vol: 0.53x
+• *LMT*: $609.80 | RSI: 53.8 | Vol: 0.31x
+• *HD*: $341.36 | RSI: 46.1 | Vol: 0.30x
+• *PG*: $173.11 | RSI: 56.9 | Vol: 0.38x
 
 🟣 *Possível Reversão / Sobrevenda (RSI < 35):*
-• *MSFT*: $441.58 | RSI: 32.2 | Vol: 0.34x
+• *MSFT*: $432.18 | RSI: 29.9 | Vol: 0.51x
