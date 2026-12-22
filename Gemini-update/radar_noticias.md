@@ -1,5 +1,5 @@
 ⚡ *RADAR DE CATALISADORES E CONTRATOS* ⚡
 
-📌 *AMAT* (13:47 - Yahoo)
-📰 *Lam Research Is Still Nearly 58% Off Its Peak After China Curbs—1 Hedge Fund Split Explains Why I Can’t Stop Buying at $200*
-🔗 [Ver Notícia](https://finnhub.io/api/news?id=e6d1e6681752d8f515c19355c4e9f34fbb1f2cb129e2849a5306a5f5f2a6b9f9)
+📌 *BAC* (13:52 - Yahoo)
+📰 *Trane Stock Is 21% Off Its High as It Makes a $6.75 Billion Data-Center Cooling Deal*
+🔗 [Ver Notícia](https://finnhub.io/api/news?id=57cca59336b1ce9d2c78ea5bd9b8f3dab391d03617f69152e4ea90c3158d7398)
