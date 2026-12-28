@@ -1,8 +1,10 @@
 🎯 *Scanner Técnico Swing Trade (14h00)*
 
 🟢 *Em Tendência de Alta (Preço > 50 > 200 | RSI 45-65):*
-• *AMZN*: $274.21 | RSI: 63.7 | Vol: 0.35x
-• *TSLA*: $393.52 | RSI: 55.3 | Vol: 0.41x
-• *LMT*: $624.79 | RSI: 59.7 | Vol: 0.20x
-• *PG*: $176.49 | RSI: 63.2 | Vol: 0.24x
+• *AMZN*: $274.11 | RSI: 63.6 | Vol: 0.28x
+• *TSLA*: $384.48 | RSI: 50.9 | Vol: 0.44x
+• *RTX*: $211.26 | RSI: 64.9 | Vol: 0.28x
+• *LMT*: $626.67 | RSI: 60.4 | Vol: 0.30x
+• *COST*: $1055.72 | RSI: 50.8 | Vol: 0.17x
+• *PG*: $175.75 | RSI: 60.4 | Vol: 0.23x
 
