@@ -1,6 +1,6 @@
-📊 *Briefing Pré-Mercado EUA* (31/12/2026)
+📊 *Briefing Pré-Mercado EUA* (01/01/2027)
 
-📈 *VIX Atual:* 17.89 — 🟢 Baixa Volatilidade (Favorável a Tendência)
+📈 *VIX Atual:* 17.69 — 🟢 Baixa Volatilidade (Favorável a Tendência)
 
 📋 *Watchlist Ativa:* 22 ativos monitorizados
 
